@@ -216,3 +216,98 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# -----------------------------------------------------------------------------
+# Cross-platform operating-system files
+# -----------------------------------------------------------------------------
+
+# macOS
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# -----------------------------------------------------------------------------
+# IDEs, editors, and local workspace state
+# -----------------------------------------------------------------------------
+
+# JetBrains IDEs (PyCharm, IntelliJ IDEA, WebStorm, and others)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code and Visual Studio local settings
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Vim, Emacs, and generic editor backup files
+*.swp
+*.swo
+*~
+.#*
+\#*\#
+
+# -----------------------------------------------------------------------------
+# Generated local artifacts
+# -----------------------------------------------------------------------------
+
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+*.rej
+*.log.*
+*.pid
+*.seed
+
+# Additional Python tool output
+.pytest_cache/
+.ruff_cache/
+.benchmarks/
+.ipynb_checkpoints/
+junit.xml
+test-results/
+reports/
+
+# -----------------------------------------------------------------------------
+# Local configuration, credentials, and scanner output
+# -----------------------------------------------------------------------------
+
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+*.kdbx
+credentials.json
+service-account.json
+.snyk-report/
+*.sarif
